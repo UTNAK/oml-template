@@ -159,7 +159,7 @@ task query(type:io.opencaesar.owl.query.OwlQueryTask, group:"oml", dependsOn: lo
  */
 task validate(type:io.opencaesar.owl.shacl.OwlShaclTask, group:"oml", dependsOn: load) {
     inputs.files(load.inputs.files) // rerun when the dataset changes
-	endpointURL = oml.dataset.url
+	endpointURL = oml.dataset.url + "/shacl?graph=union#"   // ← 変更(元: oml.dataset.url)
 	queryPath = file(oml.dataset.validations)
 	resultPath = file("build/logs/${oml.dataset.name}")
 }
