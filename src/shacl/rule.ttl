@@ -41,3 +41,16 @@ shapes:C_must_be_related_by_R_to_another_C
 			""" ;
 	] ;
 	sh:closed false .
+
+
+shapes:ComponentMustHaveId
+	a sh:NodeShape ;
+	sh:targetClass vocabulary1:Component ;
+    sh:property [
+        sh:path vocabulary1:hasId ;
+        # sh:name "{$this}, Component must have hasId" ;
+        # sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        # sh:maxCount 1 ;
+	] ;
+	sh:closed false .

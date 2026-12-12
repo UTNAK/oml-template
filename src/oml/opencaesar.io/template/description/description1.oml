@@ -25,4 +25,10 @@ description <http://opencaesar.io/template/description/description1#> as descrip
 	// 	to c1
 	// ]
 
+	// remove hasId -> ./gradlew validate -> sh:conforms  false ;
+	instance stt : vocabulary1:Component[
+		// vocabulary1:hasId "C.01"
+	]
+
+
 }
